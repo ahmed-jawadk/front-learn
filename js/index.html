@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Page</title>
+<!-- <div style="display: flex; justify-content: center; align-items: center; width:100%;font-size: 2rem;">
+    <h2 id="title" onclick="this.innerHTML='hey world'">hello world</h2>
+</div> -->
+</head>
+
+<body>
+  <main class="flexCenter">
+    <section class="phoneView flexCenter">
+      <form id="phoneForm" class="phoneForm flexCenter">
+        <label for="phoneNum">please enter phone number:</label>
+        <input type="text" id="phoneNum" class="phoneNum" autocomplete="off">
+        <p class="phone format">examples:  (555) 555 - 555 </p>
+      </form>
+
+      <section class="textView flexCenter">
+        <form id="textForm" class="textForm flexCenter">
+          <label for="textEntry">Please enter some text:</label>
+          <input
+            id="textEntry" 
+            class="textEntry"
+            type="text" 
+            autocomplete="off"
+          />
+        </form>
+      </section>
+  
+    </main>
+    <script defer src="regex.js"></script>
+  </body>
+</html>
+
+
